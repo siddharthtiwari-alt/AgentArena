@@ -1,0 +1,1070 @@
+{
+  "limit": 18,
+  "maps": {
+    "Straight shot": [
+      ".......",
+      ".......",
+      "S.....G",
+      ".......",
+      "......."
+    ],
+    "The detour": [
+      ".......",
+      "...#...",
+      "S..#..G",
+      "...#...",
+      "...#..."
+    ],
+    "Switchback": [
+      "S.#....",
+      "..#.#..",
+      "..#.#.G",
+      "..#.#..",
+      "....#.."
+    ]
+  },
+  "players": {
+    "Greedy": [
+      {
+        "status": "Delivered",
+        "optimal": 6,
+        "start": [
+          0,
+          2
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 0.0236,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0064,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0052,
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0067,
+            "position": [
+              4,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.005,
+            "position": [
+              5,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0054,
+            "position": [
+              6,
+              2
+            ]
+          }
+        ],
+        "spl": 1.0,
+        "decision_ms": 0.052
+      },
+      {
+        "status": "Step limit",
+        "optimal": 10,
+        "start": [
+          0,
+          2
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 0.0088,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0058,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0046,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0046,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0048,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0045,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0078,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0046,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0048,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0045,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0045,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0049,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0045,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0044,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0042,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0042,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0041,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0047,
+            "position": [
+              2,
+              2
+            ]
+          }
+        ],
+        "spl": 0,
+        "decision_ms": 0.09
+      },
+      {
+        "status": "Step limit",
+        "optimal": 16,
+        "start": [
+          0,
+          0
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 0.0076,
+            "position": [
+              1,
+              0
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0041,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0048,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0048,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0049,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0052,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0048,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0044,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0044,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0042,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0054,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0044,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0045,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0048,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0049,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0044,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0045,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0049,
+            "position": [
+              1,
+              1
+            ]
+          }
+        ],
+        "spl": 0,
+        "decision_ms": 0.087
+      }
+    ],
+    "BFS": [
+      {
+        "status": "Delivered",
+        "optimal": 6,
+        "start": [
+          0,
+          2
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 0.071,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.059,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0525,
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0341,
+            "position": [
+              4,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0154,
+            "position": [
+              5,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0048,
+            "position": [
+              6,
+              2
+            ]
+          }
+        ],
+        "spl": 1.0,
+        "decision_ms": 0.237
+      },
+      {
+        "status": "Delivered",
+        "optimal": 10,
+        "start": [
+          0,
+          2
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 0.0639,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0573,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0711,
+            "position": [
+              2,
+              1
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0565,
+            "position": [
+              2,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 1.0123,
+            "position": [
+              3,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0566,
+            "position": [
+              4,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0362,
+            "position": [
+              5,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0229,
+            "position": [
+              6,
+              0
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0098,
+            "position": [
+              6,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0093,
+            "position": [
+              6,
+              2
+            ]
+          }
+        ],
+        "spl": 1.0,
+        "decision_ms": 1.396
+      },
+      {
+        "status": "Delivered",
+        "optimal": 16,
+        "start": [
+          0,
+          0
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 0.0563,
+            "position": [
+              1,
+              0
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0645,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0568,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0543,
+            "position": [
+              1,
+              3
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0715,
+            "position": [
+              1,
+              4
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0737,
+            "position": [
+              2,
+              4
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0595,
+            "position": [
+              3,
+              4
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0563,
+            "position": [
+              3,
+              3
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0522,
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0421,
+            "position": [
+              3,
+              1
+            ]
+          },
+          {
+            "action": "UP",
+            "ms": 0.0354,
+            "position": [
+              3,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0288,
+            "position": [
+              4,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.0232,
+            "position": [
+              5,
+              0
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 0.022,
+            "position": [
+              6,
+              0
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0102,
+            "position": [
+              6,
+              1
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 0.0065,
+            "position": [
+              6,
+              2
+            ]
+          }
+        ],
+        "spl": 1.0,
+        "decision_ms": 0.713
+      }
+    ],
+    "Qwen3": [
+      {
+        "status": "Delivered",
+        "optimal": 6,
+        "start": [
+          0,
+          2
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 1095.3592,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 728.6551,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 696.0414,
+            "position": [
+              3,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 680.2469,
+            "position": [
+              4,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 704.9304,
+            "position": [
+              5,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 753.9753,
+            "position": [
+              6,
+              2
+            ]
+          }
+        ],
+        "spl": 1.0,
+        "decision_ms": 4659.208
+      },
+      {
+        "status": "Step limit",
+        "optimal": 10,
+        "start": [
+          0,
+          2
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 597.2001,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 585.8876,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 547.6064,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 659.1641,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 585.9732,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 710.7918,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 616.341,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 604.5488,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 136.7322,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 177.9922,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 152.7436,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 183.7895,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 153.0275,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 205.3238,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 141.4299,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 181.2108,
+            "position": [
+              2,
+              2
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 137.0408,
+            "position": [
+              1,
+              2
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 186.3877,
+            "position": [
+              2,
+              2
+            ]
+          }
+        ],
+        "spl": 0,
+        "decision_ms": 6563.191
+      },
+      {
+        "status": "Step limit",
+        "optimal": 16,
+        "start": [
+          0,
+          0
+        ],
+        "steps": [
+          {
+            "action": "RIGHT",
+            "ms": 576.5842,
+            "position": [
+              1,
+              0
+            ]
+          },
+          {
+            "action": "DOWN",
+            "ms": 465.0411,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 502.8536,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 629.4904,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 561.8076,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 635.8299,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 614.205,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 643.013,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 652.8033,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 657.2391,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 608.8491,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 640.1655,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 623.2045,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 658.3933,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 614.2192,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 682.6508,
+            "position": [
+              1,
+              1
+            ]
+          },
+          {
+            "action": "LEFT",
+            "ms": 645.4948,
+            "position": [
+              0,
+              1
+            ]
+          },
+          {
+            "action": "RIGHT",
+            "ms": 642.9804,
+            "position": [
+              1,
+              1
+            ]
+          }
+        ],
+        "spl": 0,
+        "decision_ms": 11054.825
+      }
+    ]
+  }
+}

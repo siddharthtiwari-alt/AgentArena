@@ -1,0 +1,49 @@
+Recording,Case,Expected,Always A,Cheapest eligible,Planner,Budget,Schedule,Vote,Solo 3,Panel,Solo 5
+day5-results,Early 1a,A,A,A,A,A,A,A,A,A,A
+day5-results,Early 1b,B,A,B,A,A,A,A,A,A,A
+day5-results,Early 2a,B,A,B,A,A,A,A,A,A,A
+day5-results,Early 2b,C,A,C,A,A,A,A,A,A,A
+day5-results,Early 3a,C,A,C,A,A,A,A,A,A,A
+day5-results,Early 3b,A,A,A,A,A,A,A,A,A,A
+day5-results,Late 1a,A,A,A,A,A,A,A,A,A,A
+day5-results,Late 1b,B,A,B,A,A,A,A,A,A,A
+day5-results,Late 2a,B,A,B,A,A,A,A,A,A,A
+day5-results,Late 2b,C,A,C,A,A,A,A,A,A,A
+day5-results,Late 3a,C,A,C,A,A,A,A,A,A,A
+day5-results,Late 3b,A,A,A,A,A,A,A,A,A,A
+day5-results,Close fares 1a,A,A,A,A,A,A,A,A,A,A
+day5-results,Close fares 1b,B,A,B,A,A,A,A,A,A,A
+day5-results,Close fares 2a,B,A,B,A,A,A,A,A,A,A
+day5-results,Close fares 2b,C,A,C,A,A,A,A,A,A,A
+day5-results,Close fares 3a,C,A,C,A,A,A,A,A,A,A
+day5-results,Close fares 3b,A,A,A,A,A,A,A,A,A,A
+day5-results,All eligible 1a,A,A,A,A,A,A,A,A,A,A
+day5-results,All eligible 1b,B,A,B,A,A,A,A,A,A,A
+day5-results,All eligible 2a,B,A,B,A,A,A,A,A,A,A
+day5-results,All eligible 2b,C,A,C,A,A,A,A,A,A,A
+day5-results,All eligible 3a,C,A,C,A,A,A,A,A,A,A
+day5-results,All eligible 3b,A,A,A,A,A,A,A,A,A,A
+day5-amounts,Early 1a,A,A,A,A,A,A,A,A,A,A
+day5-amounts,Early 1b,B,A,B,A,A,A,A,A,A,A
+day5-amounts,Early 2a,B,A,B,A,B,C,A,C,C,C
+day5-amounts,Early 2b,C,A,C,A,C,C,C,C,C,C
+day5-amounts,Early 3a,C,A,C,A,C,A,A,A,A,A
+day5-amounts,Early 3b,A,A,A,A,A,C,A,C,C,C
+day5-amounts,Late 1a,A,A,A,A,C,C,C,C,C,C
+day5-amounts,Late 1b,B,A,B,A,C,C,C,C,B,C
+day5-amounts,Late 2a,B,A,B,A,C,C,C,C,C,C
+day5-amounts,Late 2b,C,A,C,A,B,B,B,B,B,B
+day5-amounts,Late 3a,C,A,C,A,C,C,C,C,C,C
+day5-amounts,Late 3b,A,A,A,A,A,C,A,C,C,C
+day5-amounts,Close fares 1a,A,A,A,A,A,C,A,C,C,C
+day5-amounts,Close fares 1b,B,A,B,A,A,C,A,C,C,C
+day5-amounts,Close fares 2a,B,A,B,A,C,A,A,A,C,C
+day5-amounts,Close fares 2b,C,A,C,A,C,A,A,A,A,A
+day5-amounts,Close fares 3a,C,A,C,A,C,C,C,C,C,C
+day5-amounts,Close fares 3b,A,A,A,A,C,C,C,A,C,A
+day5-amounts,All eligible 1a,A,A,A,A,C,C,C,C,C,C
+day5-amounts,All eligible 1b,B,A,B,A,C,C,C,C,C,C
+day5-amounts,All eligible 2a,B,A,B,A,B,A,A,C,A,A
+day5-amounts,All eligible 2b,C,A,C,A,C,A,A,A,A,A
+day5-amounts,All eligible 3a,C,A,C,A,C,A,A,A,A,A
+day5-amounts,All eligible 3b,A,A,A,A,A,C,A,C,C,C

@@ -1,0 +1,30 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>AgentArena · Routing lab</title>
+<style>
+*{box-sizing:border-box}body{background:#101522;color:#edf2ff;max-width:960px;margin:3vh auto;padding:16px;font:16px/1.5 system-ui}small,b{color:#66e4cd}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;margin:6px 0}p{color:#bbcade}button,select{background:#23354b;color:white;border:1px solid #4c607b;padding:9px;border-radius:8px;font:inherit;cursor:pointer}main,nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center}article,aside{flex:1 1 310px}section,article,div.card{padding:15px;border-radius:12px;background:#1b2537;margin:10px 0}div.card{border:2px solid transparent}div.active{border-color:#66e4cd}strong{color:#ffc881}svg{display:block;width:100%}table{width:100%;text-align:right;font-size:14px;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid #374762}td:first-child,th:first-child{text-align:left}section{overflow:auto}tr.on{background:#235053}progress{width:100%;accent-color:#66e4cd}
+</style>
+<small>AGENTARENA &nbsp; / &nbsp; 08 &nbsp; · &nbsp; ROUTING LAB</small>
+<h1>Who takes the first move?</h1>
+<p>80 training maps · 40 unseen decisions · One expert per map. The planner cap applies across the entire test batch.</p>
+<nav><label>Planner cap <select id="cap"><option>10</option><option>0</option><option>40</option></select></label>
+<label>Map <select id="map"></select></label><button id="miss">Next routing error</button></nav>
+<main><article><b id="pick"></b><div id="board"></div><span id="why"></span></article><aside id="agents"></aside></main>
+<p>Circle = start · Gold = chosen step · Green = goal. Scores are clipped regression estimates, not calibrated probabilities. The referee accepts any move on a shortest path.</p>
+<section><table><thead><tr><th>Policy</th><th>Hits / 40</th><th>DQN</th><th>Qwen3</th><th>BFS</th><th>Expert ms</th><th>Router ms</th></tr></thead><tbody id="table"></tbody></table></section>
+<p>Times sum recorded calls on this CPU. Routing overhead is a separate batch measurement. No server startup or training included. First 10 uses BFS on the first ten maps and DQN elsewhere.</p>
+<script>
+const d=__DATA__, $=id=>document.getElementById(id), key=()=>'Router '+$('cap').value;
+d.rows.forEach((r,i)=>$('map').add(new Option(i+1,i)));$('map').value=25;
+function draw(){
+ const i=+$('map').value,r=d.rows[i],a=d.scores[key()].picks[i],name=d.names[a],move=r.runs[name].action,[x,y]=r.options[move];
+ $('pick').textContent=name+' → '+move+' · '+(r.correct[a]?'On a shortest path':'Detour');
+ let svg='<svg viewBox="0 0 350 250">';
+ r.board.forEach((line,j)=>[...line].forEach((c,k)=>svg+='<rect x="'+(50*k+2)+'" y="'+(50*j+2)+'" width="46" height="46" rx="7" fill="'+(c==='#'?'#090e17':c==='G'?'#208368':x===k&&y===j?'#ffc881':'#35465e')+'"/>'));
+ $('board').innerHTML=svg+'<circle cx="'+(r.start[0]*50+25)+'" cy="'+(r.start[1]*50+25)+'" r="13" fill="white"/></svg>';
+ $('why').textContent='Estimated BFS gain over best alternative: '+(100*r.gain).toFixed(1)+' points. Largest gains receive planner slots first.';
+ $('agents').innerHTML=d.names.map((n,j)=>'<div class="card '+(j===a?'active':'')+'"><b>'+n+'</b> · '+r.runs[n].action+' · '+(r.correct[j]?'Optimal':'<strong>Detour</strong>')+'<progress max="1" value="'+r.estimates[j]+'"></progress>Score '+r.estimates[j].toFixed(3)+' · '+r.runs[n].ms.toFixed(3)+' ms</div>').join('');
+ $('table').innerHTML=Object.entries(d.scores).map(([n,s])=>'<tr class="'+(n===key()?'on':'')+'">'+[n,s.hits,...s.counts,s.expert_ms.toFixed(2),s.routing_ms.toFixed(2)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+}
+$('cap').onchange=$('map').onchange=draw;
+$('miss').onclick=()=>{for(let j=1;j<=40;j++){let i=(+$('map').value+j)%40;if(!d.rows[i].correct[d.scores[key()].picks[i]]){$('map').value=i;draw();return}}$('why').textContent='No errors with this cap.'};draw()
+</script></html>

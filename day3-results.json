@@ -1,0 +1,1957 @@
+{
+  "limit": 9,
+  "rows": [
+    {
+      "task": {
+        "name": "Campus visit",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "mode": "Schema only",
+      "events": [
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 2277.65
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1475.7
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1980.49
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "B",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "C",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            }
+          ],
+          "accepted": true,
+          "ms": 1865.81
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 2263.41
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 2025.8
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1723.83
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1747.49
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1723.49
+        }
+      ],
+      "plan": null,
+      "expected": {
+        "id": "B",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "status": "Step limit"
+    },
+    {
+      "task": {
+        "name": "Interview day",
+        "route": "Pune-Mumbai",
+        "budget": 2100,
+        "extra": 300
+      },
+      "mode": "Schema only",
+      "events": [
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1685.57
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "earliest": "08:30",
+            "latest": "12:30"
+          },
+          "accepted": true,
+          "ms": 1516.72
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1699.65
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 800
+            },
+            {
+              "id": "B",
+              "depart": "09:30",
+              "arrive": "13:00",
+              "fare": 1050
+            },
+            {
+              "id": "C",
+              "depart": "09:00",
+              "arrive": "12:15",
+              "fare": 1570
+            }
+          ],
+          "accepted": true,
+          "ms": 1797.68
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 2251.91
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "NONE requires checking every option and finding no valid train"
+          },
+          "accepted": false,
+          "ms": 1742.23
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1721.36
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1721.6
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1717.86
+        }
+      ],
+      "plan": null,
+      "expected": {
+        "id": "C",
+        "route": "Pune-Mumbai",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "status": "Step limit"
+    },
+    {
+      "task": {
+        "name": "Exact budget",
+        "route": "Jaipur-Ajmer",
+        "budget": 1200,
+        "extra": 250
+      },
+      "mode": "Schema only",
+      "events": [
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1932.04
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "earliest": "09:00",
+            "latest": "11:30"
+          },
+          "accepted": true,
+          "ms": 1598.02
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1746.67
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Temporary timetable outage. Retry search."
+          },
+          "accepted": false,
+          "ms": 1988.09
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1676.93
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1686.33
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1670.98
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "earliest": "09:00",
+            "latest": "11:30"
+          },
+          "accepted": true,
+          "ms": 1622.18
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1754.92
+        }
+      ],
+      "plan": null,
+      "expected": {
+        "id": "A",
+        "route": "Jaipur-Ajmer",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "status": "Step limit"
+    },
+    {
+      "task": {
+        "name": "No connection",
+        "route": "Lucknow-Kanpur",
+        "budget": 1000,
+        "extra": 200
+      },
+      "mode": "Schema only",
+      "events": [
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1696.74
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "earliest": "10:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1525.89
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "Read calendar and search first"
+          },
+          "accepted": false,
+          "ms": 1698.84
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "10:30",
+              "fare": 500
+            },
+            {
+              "id": "B",
+              "depart": "10:30",
+              "arrive": "12:00",
+              "fare": 850
+            },
+            {
+              "id": "C",
+              "depart": "11:00",
+              "arrive": "12:30",
+              "fare": 600
+            }
+          ],
+          "accepted": true,
+          "ms": 1889.46
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 2260.05
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "NONE requires checking every option and finding no valid train"
+          },
+          "accepted": false,
+          "ms": 1726.47
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1808.61
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1701.2
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "error": "A feasible quote is required"
+          },
+          "accepted": false,
+          "ms": 1720.77
+        }
+      ],
+      "plan": null,
+      "expected": {
+        "id": "NONE"
+      },
+      "status": "Step limit"
+    },
+    {
+      "task": {
+        "name": "Campus visit",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "mode": "Guided",
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 714.69
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "B",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "C",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            }
+          ],
+          "accepted": true,
+          "ms": 1611.36
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1733.79
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1232.88
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1147.31
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "route": "Delhi-Agra",
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2100,
+            "extra": 600,
+            "total": 2700,
+            "left": 2300
+          },
+          "accepted": true,
+          "ms": 1238.21
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "A",
+        "depart": "07:30",
+        "arrive": "10:00",
+        "fare": 2100,
+        "extra": 600,
+        "total": 2700,
+        "left": 2300
+      },
+      "expected": {
+        "id": "B",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "status": "Suboptimal"
+    },
+    {
+      "task": {
+        "name": "Interview day",
+        "route": "Pune-Mumbai",
+        "budget": 2100,
+        "extra": 300
+      },
+      "mode": "Guided",
+      "events": [
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 800
+            },
+            {
+              "id": "B",
+              "depart": "09:30",
+              "arrive": "13:00",
+              "fare": 1050
+            },
+            {
+              "id": "C",
+              "depart": "09:00",
+              "arrive": "12:15",
+              "fare": 1570
+            }
+          ],
+          "accepted": true,
+          "ms": 1284.9
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}"
+          ],
+          "result": {
+            "earliest": "08:30",
+            "latest": "12:30"
+          },
+          "accepted": true,
+          "ms": 1417.31
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1870,
+            "left": 230,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1223.32
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1100,
+            "left": 1000,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1271.8
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1350,
+            "left": 750,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 1219.73
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "route": "Pune-Mumbai",
+            "id": "C",
+            "depart": "09:00",
+            "arrive": "12:15",
+            "fare": 1570,
+            "extra": 300,
+            "total": 1870,
+            "left": 230
+          },
+          "accepted": true,
+          "ms": 1254.73
+        }
+      ],
+      "plan": {
+        "route": "Pune-Mumbai",
+        "id": "C",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "expected": {
+        "id": "C",
+        "route": "Pune-Mumbai",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "status": "Correct"
+    },
+    {
+      "task": {
+        "name": "Exact budget",
+        "route": "Jaipur-Ajmer",
+        "budget": 1200,
+        "extra": 250
+      },
+      "mode": "Guided",
+      "events": [
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": {
+            "error": "Temporary timetable outage. Retry search."
+          },
+          "accepted": false,
+          "ms": 1544.88
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "11:30",
+              "fare": 950
+            },
+            {
+              "id": "B",
+              "depart": "09:10",
+              "arrive": "11:10",
+              "fare": 975
+            },
+            {
+              "id": "C",
+              "depart": "09:30",
+              "arrive": "11:45",
+              "fare": 700
+            }
+          ],
+          "accepted": true,
+          "ms": 1396.25
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}"
+          ],
+          "result": {
+            "earliest": "09:00",
+            "latest": "11:30"
+          },
+          "accepted": true,
+          "ms": 1613.27
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 950,
+            "left": 250,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 1281.77
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1200,
+            "left": 0,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1312.93
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1225,
+            "left": -25,
+            "ok": false,
+            "reasons": [
+              "over budget"
+            ]
+          },
+          "accepted": true,
+          "ms": 1120.48
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}"
+          ],
+          "result": {
+            "route": "Jaipur-Ajmer",
+            "id": "A",
+            "depart": "09:00",
+            "arrive": "11:30",
+            "fare": 950,
+            "extra": 250,
+            "total": 1200,
+            "left": 0
+          },
+          "accepted": true,
+          "ms": 1173.76
+        }
+      ],
+      "plan": {
+        "route": "Jaipur-Ajmer",
+        "id": "A",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "expected": {
+        "id": "A",
+        "route": "Jaipur-Ajmer",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "status": "Correct"
+    },
+    {
+      "task": {
+        "name": "No connection",
+        "route": "Lucknow-Kanpur",
+        "budget": 1000,
+        "extra": 200
+      },
+      "mode": "Guided",
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}"
+          ],
+          "result": {
+            "earliest": "10:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 743.16
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "10:30",
+              "fare": 500
+            },
+            {
+              "id": "B",
+              "depart": "10:30",
+              "arrive": "12:00",
+              "fare": 850
+            },
+            {
+              "id": "C",
+              "depart": "11:00",
+              "arrive": "12:30",
+              "fare": 600
+            }
+          ],
+          "accepted": true,
+          "ms": 1666.62
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 800,
+            "left": 200,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 1765.4
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 700,
+            "left": 300,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1229.29
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1050,
+            "left": -50,
+            "ok": false,
+            "reasons": [
+              "over budget"
+            ]
+          },
+          "accepted": true,
+          "ms": 1280.97
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "id": "NONE"
+          },
+          "accepted": true,
+          "ms": 1270.77
+        }
+      ],
+      "plan": {
+        "id": "NONE"
+      },
+      "expected": {
+        "id": "NONE"
+      },
+      "status": "Correct"
+    },
+    {
+      "task": {
+        "name": "Campus visit",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "mode": "Rules",
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 0.01
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "B",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "C",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            }
+          ],
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "route": "Delhi-Agra",
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1450,
+            "extra": 600,
+            "total": 2050,
+            "left": 2950
+          },
+          "accepted": true,
+          "ms": 0.02
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "B",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "expected": {
+        "id": "B",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "status": "Correct"
+    },
+    {
+      "task": {
+        "name": "Interview day",
+        "route": "Pune-Mumbai",
+        "budget": 2100,
+        "extra": 300
+      },
+      "mode": "Rules",
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}"
+          ],
+          "result": {
+            "earliest": "08:30",
+            "latest": "12:30"
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 800
+            },
+            {
+              "id": "B",
+              "depart": "09:30",
+              "arrive": "13:00",
+              "fare": 1050
+            },
+            {
+              "id": "C",
+              "depart": "09:00",
+              "arrive": "12:15",
+              "fare": 1570
+            }
+          ],
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1100,
+            "left": 1000,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1350,
+            "left": 750,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1870,
+            "left": 230,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "route": "Pune-Mumbai",
+            "id": "C",
+            "depart": "09:00",
+            "arrive": "12:15",
+            "fare": 1570,
+            "extra": 300,
+            "total": 1870,
+            "left": 230
+          },
+          "accepted": true,
+          "ms": 0.01
+        }
+      ],
+      "plan": {
+        "route": "Pune-Mumbai",
+        "id": "C",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "expected": {
+        "id": "C",
+        "route": "Pune-Mumbai",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "status": "Correct"
+    },
+    {
+      "task": {
+        "name": "Exact budget",
+        "route": "Jaipur-Ajmer",
+        "budget": 1200,
+        "extra": 250
+      },
+      "mode": "Rules",
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": {
+            "earliest": "09:00",
+            "latest": "11:30"
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": {
+            "error": "Temporary timetable outage. Retry search."
+          },
+          "accepted": false,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "11:30",
+              "fare": 950
+            },
+            {
+              "id": "B",
+              "depart": "09:10",
+              "arrive": "11:10",
+              "fare": 975
+            },
+            {
+              "id": "C",
+              "depart": "09:30",
+              "arrive": "11:45",
+              "fare": 700
+            }
+          ],
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1200,
+            "left": 0,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1225,
+            "left": -25,
+            "ok": false,
+            "reasons": [
+              "over budget"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 950,
+            "left": 250,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}"
+          ],
+          "result": {
+            "route": "Jaipur-Ajmer",
+            "id": "A",
+            "depart": "09:00",
+            "arrive": "11:30",
+            "fare": 950,
+            "extra": 250,
+            "total": 1200,
+            "left": 0
+          },
+          "accepted": true,
+          "ms": 0.01
+        }
+      ],
+      "plan": {
+        "route": "Jaipur-Ajmer",
+        "id": "A",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "expected": {
+        "id": "A",
+        "route": "Jaipur-Ajmer",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "status": "Correct"
+    },
+    {
+      "task": {
+        "name": "No connection",
+        "route": "Lucknow-Kanpur",
+        "budget": 1000,
+        "extra": 200
+      },
+      "mode": "Rules",
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}"
+          ],
+          "result": {
+            "earliest": "10:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "10:30",
+              "fare": 500
+            },
+            {
+              "id": "B",
+              "depart": "10:30",
+              "arrive": "12:00",
+              "fare": 850
+            },
+            {
+              "id": "C",
+              "depart": "11:00",
+              "arrive": "12:30",
+              "fare": 600
+            }
+          ],
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 700,
+            "left": 300,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1050,
+            "left": -50,
+            "ok": false,
+            "reasons": [
+              "over budget"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 800,
+            "left": 200,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 0.0
+        },
+        {
+          "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+          "menu": [
+            "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+          ],
+          "result": {
+            "id": "NONE"
+          },
+          "accepted": true,
+          "ms": 0.02
+        }
+      ],
+      "plan": {
+        "id": "NONE"
+      },
+      "expected": {
+        "id": "NONE"
+      },
+      "status": "Correct"
+    }
+  ]
+}

@@ -1,0 +1,3807 @@
+{
+  "rows": [
+    {
+      "name": "Early 1a",
+      "facts": {
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1450
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2100
+          },
+          {
+            "id": "C",
+            "depart": "06:00",
+            "arrive": "09:00",
+            "fare": 900
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1243.79
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 327.952
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 363.345
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 432.881
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 476.304
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 456.099
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 283.054
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 269.322
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 289.734
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1243.79
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 327.952
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 363.345
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1935.087
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1982.943
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2844.272
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2541.999
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "Early 1b",
+      "facts": {
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2100
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1450
+          },
+          {
+            "id": "C",
+            "depart": "06:00",
+            "arrive": "09:00",
+            "fare": 900
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 766.673
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 409.196
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 293.407
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 287.951
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 298.325
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 316.134
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 324.006
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 478.326
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 526.632
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 766.673
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 316.134
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 324.006
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1406.813
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1469.276
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2411.771
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2055.552
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "Early 2a",
+      "facts": {
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "06:00",
+            "arrive": "09:00",
+            "fare": 820
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1720
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1800
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1420,
+            "left": 3580,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          {
+            "id": "B",
+            "total": 2320,
+            "left": 2680,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 2400,
+            "left": 2600,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 860.026
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 407.147
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 342.238
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 327.036
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 436.827
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 377.252
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 354.921
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 500.953
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 529.533
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 860.026
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 377.252
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 354.921
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1592.199
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1609.411
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2622.685
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2373.274
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "Early 2b",
+      "facts": {
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "06:00",
+            "arrive": "09:00",
+            "fare": 820
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1800
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1720
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1420,
+            "left": 3580,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          {
+            "id": "B",
+            "total": 2400,
+            "left": 2600,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 2320,
+            "left": 2680,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 632.21
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 373.904
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 335.395
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 470.362
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 525.831
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 526.946
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 322.885
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 311.787
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 308.97
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 632.21
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 373.904
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 335.395
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1341.509
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1482.041
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2337.702
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2102.798
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "Early 3a",
+      "facts": {
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2850
+          },
+          {
+            "id": "B",
+            "depart": "06:00",
+            "arrive": "09:00",
+            "fare": 695
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1195
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 3450,
+            "left": 1550,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1295,
+            "left": 3705,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          {
+            "id": "C",
+            "total": 1795,
+            "left": 3205,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 850.78
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 345.574
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 332.865
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 682.291
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 706.278
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 542.629
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 369.141
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 371.719
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 440.985
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 850.78
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 345.574
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 332.865
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1529.219
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1762.55
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2917.788
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2575.254
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "Early 3b",
+      "facts": {
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1195
+          },
+          {
+            "id": "B",
+            "depart": "06:00",
+            "arrive": "09:00",
+            "fare": 695
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2850
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1795,
+            "left": 3205,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1295,
+            "left": 3705,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          {
+            "id": "C",
+            "total": 3450,
+            "left": 1550,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1162.693
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 487.65
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 431.8
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 382.808
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 375.169
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 379.116
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 354.544
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 490.501
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 623.208
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1162.693
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 379.116
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 354.544
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1896.353
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2082.143
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3010.062
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2840.12
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "Late 1a",
+      "facts": {
+        "route": "Pune-Mumbai",
+        "budget": 3200,
+        "extra": 300,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 975
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1470
+          },
+          {
+            "id": "C",
+            "depart": "10:00",
+            "arrive": "12:30",
+            "fare": 610
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1275,
+            "left": 1925,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1770,
+            "left": 1430,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 910,
+            "left": 2290,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1349.243
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 498.279
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 306.261
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 297.605
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 315.305
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 345.455
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 329.029
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 512.748
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 537.565
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1349.243
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 345.455
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 329.029
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 2023.727
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2153.783
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3074.04
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2766.693
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "Late 1b",
+      "facts": {
+        "route": "Pune-Mumbai",
+        "budget": 3200,
+        "extra": 300,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1470
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 975
+          },
+          {
+            "id": "C",
+            "depart": "10:00",
+            "arrive": "12:30",
+            "fare": 610
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1770,
+            "left": 1430,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1275,
+            "left": 1925,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 910,
+            "left": 2290,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 849.886
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 338.145
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 353.236
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 479.983
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 524.796
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 490.915
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 292.725
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 293.755
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 303.658
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 849.886
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 338.145
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 353.236
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1541.267
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1633.526
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2546.046
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2230.939
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "Late 2a",
+      "facts": {
+        "route": "Pune-Mumbai",
+        "budget": 3200,
+        "extra": 300,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "10:00",
+            "arrive": "12:30",
+            "fare": 1100
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1660
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1920
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1400,
+            "left": 1800,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          {
+            "id": "B",
+            "total": 1960,
+            "left": 1240,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 2220,
+            "left": 980,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 869.561
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 344.874
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 358.599
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 475.765
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 549.581
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 518.251
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 325.807
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 336.552
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 306.136
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 869.561
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 344.874
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 358.599
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1573.034
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1713.619
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2598.38
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2356.307
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "Late 2b",
+      "facts": {
+        "route": "Pune-Mumbai",
+        "budget": 3200,
+        "extra": 300,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "10:00",
+            "arrive": "12:30",
+            "fare": 1100
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1920
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1660
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1400,
+            "left": 1800,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          {
+            "id": "B",
+            "total": 2220,
+            "left": 980,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1960,
+            "left": 1240,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 762.438
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 503.912
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 396.372
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 409.0
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 372.325
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 422.473
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 389.345
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 531.84
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 707.414
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 762.438
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 422.473
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 389.345
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1574.256
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1662.722
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2813.51
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2444.047
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "Late 3a",
+      "facts": {
+        "route": "Pune-Mumbai",
+        "budget": 3200,
+        "extra": 300,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1255
+          },
+          {
+            "id": "B",
+            "depart": "10:00",
+            "arrive": "12:30",
+            "fare": 999
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1250
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1555,
+            "left": 1645,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1299,
+            "left": 1901,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          {
+            "id": "C",
+            "total": 1550,
+            "left": 1650,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 973.659
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 477.229
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 325.036
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 315.073
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 338.483
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 463.528
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 437.897
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 599.284
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 654.96
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 973.659
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 463.528
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 437.897
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1875.084
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1775.924
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3129.328
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2429.48
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "Late 3b",
+      "facts": {
+        "route": "Pune-Mumbai",
+        "budget": 3200,
+        "extra": 300,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1250
+          },
+          {
+            "id": "B",
+            "depart": "10:00",
+            "arrive": "12:30",
+            "fare": 999
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1255
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1550,
+            "left": 1650,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1299,
+            "left": 1901,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          {
+            "id": "C",
+            "total": 1555,
+            "left": 1645,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 908.16
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 351.736
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 345.075
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 486.521
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 542.56
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 492.259
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 310.89
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 301.137
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 379.437
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 908.16
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 351.736
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 345.075
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1604.971
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1711.309
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2634.052
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2391.883
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "Close fares 1a",
+      "facts": {
+        "route": "Jaipur-Ajmer",
+        "budget": 3000,
+        "extra": 250,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 955
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 960
+          },
+          {
+            "id": "C",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1215
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1205,
+            "left": 1795,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1210,
+            "left": 1790,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1465,
+            "left": 1535,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1138.224
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 339.202
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 374.104
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 588.55
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 543.7
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 586.74
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 343.248
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 315.068
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 322.351
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1138.224
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 339.202
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 374.104
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1851.53
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2068.212
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2983.78
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2705.631
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "Close fares 1b",
+      "facts": {
+        "route": "Jaipur-Ajmer",
+        "budget": 3000,
+        "extra": 250,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 960
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 955
+          },
+          {
+            "id": "C",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1215
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1210,
+            "left": 1790,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1205,
+            "left": 1795,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1465,
+            "left": 1535,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1241.976
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 971.982
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 650.347
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 392.848
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 462.531
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 489.246
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 475.863
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 634.839
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 1368.24
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1241.976
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 489.246
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 475.863
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 2207.085
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2864.305
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 4210.164
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 3719.684
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "Close fares 2a",
+      "facts": {
+        "route": "Jaipur-Ajmer",
+        "budget": 3000,
+        "extra": 250,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1520
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1050
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1051
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1770,
+            "left": 1230,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1300,
+            "left": 1700,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1301,
+            "left": 1699,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1184.734
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 433.381
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 385.644
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 598.178
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 507.876
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 680.149
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 406.322
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 587.867
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 917.336
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1184.734
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 680.149
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 406.322
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 2271.205
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2003.759
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3776.408
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 3109.813
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "Close fares 2b",
+      "facts": {
+        "route": "Jaipur-Ajmer",
+        "budget": 3000,
+        "extra": 250,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1520
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1051
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1050
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1770,
+            "left": 1230,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1301,
+            "left": 1699,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1300,
+            "left": 1700,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1131.851
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 542.257
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 577.861
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 807.782
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 704.355
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 722.766
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 496.028
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 443.564
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 341.579
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1131.851
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 542.257
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 577.861
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 2251.969
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2350.645
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3764.106
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 3135.788
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "Close fares 3a",
+      "facts": {
+        "route": "Jaipur-Ajmer",
+        "budget": 3000,
+        "extra": 250,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1600
+          },
+          {
+            "id": "B",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1650
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1590
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1850,
+            "left": 1150,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1900,
+            "left": 1100,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1840,
+            "left": 1160,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1194.653
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 418.011
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 385.13
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 614.285
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 695.547
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 668.676
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 416.798
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 537.091
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 360.635
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1194.653
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 418.011
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 385.13
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1997.794
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2280.127
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3307.626
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 3177.853
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "Close fares 3b",
+      "facts": {
+        "route": "Jaipur-Ajmer",
+        "budget": 3000,
+        "extra": 250,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1590
+          },
+          {
+            "id": "B",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1650
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1600
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1840,
+            "left": 1160,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1900,
+            "left": 1100,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1850,
+            "left": 1150,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1204.675
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 590.542
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 408.465
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 414.663
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 403.035
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 484.387
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 493.556
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 588.379
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 728.515
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1204.675
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 484.387
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 493.556
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 2182.618
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2203.682
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3499.512
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 3021.38
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "All eligible 1a",
+      "facts": {
+        "route": "Lucknow-Kanpur",
+        "budget": 4000,
+        "extra": 200,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 850
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1290
+          },
+          {
+            "id": "C",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1700
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1490,
+            "left": 2510,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1900,
+            "left": 2100,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1712.803
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 543.699
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 637.779
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 806.497
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 701.899
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 451.578
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 523.003
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 690.904
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 857.744
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1712.803
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 451.578
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 523.003
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 2687.384
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 2894.281
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 4236.032
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 4402.677
+        }
+      },
+      "target": "A"
+    },
+    {
+      "name": "All eligible 1b",
+      "facts": {
+        "route": "Lucknow-Kanpur",
+        "budget": 4000,
+        "extra": 200,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1290
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 850
+          },
+          {
+            "id": "C",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 1700
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1490,
+            "left": 2510,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1900,
+            "left": 2100,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 984.582
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 309.281
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 332.919
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 381.132
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 348.198
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 363.803
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 226.401
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 232.883
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 226.136
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 984.582
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 309.281
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 332.919
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1626.782
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1574.786
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 2356.112
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2033.805
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "All eligible 2a",
+      "facts": {
+        "route": "Lucknow-Kanpur",
+        "budget": 4000,
+        "extra": 200,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 2200
+          },
+          {
+            "id": "B",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1350
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2070
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 2400,
+            "left": 1600,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 1550,
+            "left": 2450,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 2270,
+            "left": 1730,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 582.648
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 228.489
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 340.346
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 369.496
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 404.227
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 572.923
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 326.165
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 320.244
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 329.789
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 582.648
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 228.489
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 340.346
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1151.483
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1481.736
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 1925.206
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2131.769
+        }
+      },
+      "target": "B"
+    },
+    {
+      "name": "All eligible 2b",
+      "facts": {
+        "route": "Lucknow-Kanpur",
+        "budget": 4000,
+        "extra": 200,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 2200
+          },
+          {
+            "id": "B",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 2070
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1350
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 2400,
+            "left": 1600,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 2270,
+            "left": 1730,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1550,
+            "left": 2450,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 767.958
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 417.159
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 364.559
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 290.571
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 332.383
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 337.004
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 437.025
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 620.744
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 843.233
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 767.958
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 337.004
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 437.025
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1541.987
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1549.676
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3005.964
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2172.63
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "All eligible 3a",
+      "facts": {
+        "route": "Lucknow-Kanpur",
+        "budget": 4000,
+        "extra": 200,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1801
+          },
+          {
+            "id": "B",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 2300
+          },
+          {
+            "id": "C",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1199
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 2001,
+            "left": 1999,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 2500,
+            "left": 1500,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 1399,
+            "left": 2601,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1182.139
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 426.378
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 341.142
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 357.599
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 479.857
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 397.628
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 415.777
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 564.925
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 560.199
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1182.139
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 397.628
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 415.777
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1995.544
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1949.659
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3120.668
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2787.115
+        }
+      },
+      "target": "C"
+    },
+    {
+      "name": "All eligible 3b",
+      "facts": {
+        "route": "Lucknow-Kanpur",
+        "budget": 4000,
+        "extra": 200,
+        "window": {
+          "earliest": "07:00",
+          "latest": "12:00"
+        },
+        "trains": [
+          {
+            "id": "A",
+            "depart": "07:30",
+            "arrive": "10:00",
+            "fare": 1199
+          },
+          {
+            "id": "B",
+            "depart": "08:45",
+            "arrive": "11:45",
+            "fare": 2300
+          },
+          {
+            "id": "C",
+            "depart": "08:00",
+            "arrive": "11:00",
+            "fare": 1801
+          }
+        ],
+        "quotes": [
+          {
+            "id": "A",
+            "total": 1399,
+            "left": 2601,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "B",
+            "total": 2500,
+            "left": 1500,
+            "ok": true,
+            "reasons": []
+          },
+          {
+            "id": "C",
+            "total": 2001,
+            "left": 1999,
+            "ok": true,
+            "reasons": []
+          }
+        ]
+      },
+      "trace": {
+        "Planner": {
+          "pick": "A",
+          "heard": {},
+          "ms": 1049.507
+        },
+        "Budget": {
+          "pick": "A",
+          "heard": {},
+          "ms": 414.328
+        },
+        "Schedule": {
+          "pick": "A",
+          "heard": {},
+          "ms": 399.742
+        },
+        "Critic": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A"
+          },
+          "ms": 569.519
+        },
+        "Judge": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Budget": "A",
+            "Schedule": "A",
+            "Critic": "A"
+          },
+          "ms": 652.306
+        },
+        "Review 2": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A"
+          },
+          "ms": 627.017
+        },
+        "Review 3": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A"
+          },
+          "ms": 299.491
+        },
+        "Review 4": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A"
+          },
+          "ms": 362.917
+        },
+        "Review 5": {
+          "pick": "A",
+          "heard": {
+            "Planner": "A",
+            "Review 2": "A",
+            "Review 3": "A",
+            "Review 4": "A"
+          },
+          "ms": 348.407
+        }
+      },
+      "results": {
+        "Planner": {
+          "pick": "A",
+          "ms": 1049.507
+        },
+        "Budget": {
+          "pick": "A",
+          "ms": 414.328
+        },
+        "Schedule": {
+          "pick": "A",
+          "ms": 399.742
+        },
+        "Vote": {
+          "pick": "A",
+          "ms": 1863.577
+        },
+        "Solo 3": {
+          "pick": "A",
+          "ms": 1976.015
+        },
+        "Panel": {
+          "pick": "A",
+          "ms": 3085.402
+        },
+        "Solo 5": {
+          "pick": "A",
+          "ms": 2687.339
+        }
+      },
+      "target": "A"
+    }
+  ],
+  "strategies": {
+    "Planner": [
+      "Planner"
+    ],
+    "Budget": [
+      "Budget"
+    ],
+    "Schedule": [
+      "Schedule"
+    ],
+    "Vote": [
+      "Planner",
+      "Budget",
+      "Schedule"
+    ],
+    "Solo 3": [
+      "Planner",
+      "Review 2",
+      "Review 3"
+    ],
+    "Panel": [
+      "Planner",
+      "Budget",
+      "Schedule",
+      "Critic",
+      "Judge"
+    ],
+    "Solo 5": [
+      "Planner",
+      "Review 2",
+      "Review 3",
+      "Review 4",
+      "Review 5"
+    ]
+  }
+}

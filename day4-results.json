@@ -1,0 +1,1792 @@
+{
+  "rows": [
+    {
+      "task": {
+        "name": "Campus visit",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1599.52
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "B",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "C",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            }
+          ],
+          "accepted": true,
+          "ms": 1766.45
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 2182.73
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1571.54
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1561.01
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}"
+        ],
+        "ms": 2125.36,
+        "id": "A"
+      },
+      "window": {
+        "earliest": "07:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 1500,
+          "left": 3500,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        },
+        "A": {
+          "id": "A",
+          "total": 2700,
+          "left": 2300,
+          "ok": true,
+          "reasons": []
+        },
+        "B": {
+          "id": "B",
+          "total": 2050,
+          "left": 2950,
+          "ok": true,
+          "reasons": []
+        }
+      },
+      "options": [
+        "A",
+        "B"
+      ],
+      "delta": {
+        "B": 650
+      },
+      "reviews": [
+        {
+          "tag": "Totals only",
+          "options": [
+            "A",
+            "B"
+          ],
+          "choice": "A",
+          "ms": 941.35
+        },
+        {
+          "tag": "With comparison",
+          "options": [
+            "A",
+            "B"
+          ],
+          "choice": "A",
+          "ms": 499.71
+        },
+        {
+          "tag": "Totals reversed",
+          "options": [
+            "B",
+            "A"
+          ],
+          "choice": "A",
+          "ms": 477.19
+        },
+        {
+          "tag": "Comparison reversed",
+          "options": [
+            "B",
+            "A"
+          ],
+          "choice": "A",
+          "ms": 549.38
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "A",
+        "depart": "07:30",
+        "arrive": "10:00",
+        "fare": 2100,
+        "extra": 600,
+        "total": 2700,
+        "left": 2300
+      },
+      "expected": {
+        "id": "B",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "correct": false,
+      "challenge": {
+        "action": "SWITCH",
+        "choice": "B",
+        "ms": 827.97
+      },
+      "verified_id": "B",
+      "checked_id": "B"
+    },
+    {
+      "task": {
+        "name": "AB reversed",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "B",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "C",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            }
+          ],
+          "accepted": true,
+          "ms": 2188.87
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1869.15
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1401.1
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1340.46
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1317.9
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}"
+        ],
+        "ms": 1369.17,
+        "id": "A"
+      },
+      "window": {
+        "earliest": "07:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 1500,
+          "left": 3500,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        },
+        "A": {
+          "id": "A",
+          "total": 2050,
+          "left": 2950,
+          "ok": true,
+          "reasons": []
+        },
+        "B": {
+          "id": "B",
+          "total": 2700,
+          "left": 2300,
+          "ok": true,
+          "reasons": []
+        }
+      },
+      "options": [
+        "A",
+        "B"
+      ],
+      "delta": {
+        "B": -650
+      },
+      "reviews": [
+        {
+          "tag": "Totals only",
+          "options": [
+            "A",
+            "B"
+          ],
+          "choice": "A",
+          "ms": 449.13
+        },
+        {
+          "tag": "With comparison",
+          "options": [
+            "A",
+            "B"
+          ],
+          "choice": "A",
+          "ms": 481.36
+        },
+        {
+          "tag": "Totals reversed",
+          "options": [
+            "B",
+            "A"
+          ],
+          "choice": "A",
+          "ms": 411.41
+        },
+        {
+          "tag": "Comparison reversed",
+          "options": [
+            "B",
+            "A"
+          ],
+          "choice": "A",
+          "ms": 591.16
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "A",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "expected": {
+        "id": "A",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "correct": true,
+      "challenge": {
+        "action": "SWITCH",
+        "choice": "B",
+        "ms": 258.97
+      },
+      "verified_id": "A",
+      "checked_id": "A"
+    },
+    {
+      "task": {
+        "name": "AC lower C",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "B",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            },
+            {
+              "id": "C",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            }
+          ],
+          "accepted": true,
+          "ms": 1970.32
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1605.51
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1377.12
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1468.16
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1196.66
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+        ],
+        "ms": 1292.07,
+        "id": "C"
+      },
+      "window": {
+        "earliest": "07:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 2050,
+          "left": 2950,
+          "ok": true,
+          "reasons": []
+        },
+        "A": {
+          "id": "A",
+          "total": 2700,
+          "left": 2300,
+          "ok": true,
+          "reasons": []
+        },
+        "B": {
+          "id": "B",
+          "total": 1500,
+          "left": 3500,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        }
+      },
+      "options": [
+        "A",
+        "C"
+      ],
+      "delta": {
+        "A": -650
+      },
+      "reviews": [
+        {
+          "tag": "Totals only",
+          "options": [
+            "A",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 486.16
+        },
+        {
+          "tag": "With comparison",
+          "options": [
+            "A",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 400.86
+        },
+        {
+          "tag": "Totals reversed",
+          "options": [
+            "C",
+            "A"
+          ],
+          "choice": "C",
+          "ms": 403.1
+        },
+        {
+          "tag": "Comparison reversed",
+          "options": [
+            "C",
+            "A"
+          ],
+          "choice": "C",
+          "ms": 400.68
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "C",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "expected": {
+        "id": "C",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "correct": true,
+      "challenge": {
+        "action": "SWITCH",
+        "choice": "A",
+        "ms": 181.42
+      },
+      "verified_id": "C",
+      "checked_id": "C"
+    },
+    {
+      "task": {
+        "name": "AC lower A",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1665.72
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "B",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            },
+            {
+              "id": "C",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            }
+          ],
+          "accepted": true,
+          "ms": 1623.4
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1744.45
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1220.38
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1174.51
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+        ],
+        "ms": 1274.61,
+        "id": "A"
+      },
+      "window": {
+        "earliest": "07:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "A": {
+          "id": "A",
+          "total": 2050,
+          "left": 2950,
+          "ok": true,
+          "reasons": []
+        },
+        "C": {
+          "id": "C",
+          "total": 2700,
+          "left": 2300,
+          "ok": true,
+          "reasons": []
+        },
+        "B": {
+          "id": "B",
+          "total": 1500,
+          "left": 3500,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        }
+      },
+      "options": [
+        "A",
+        "C"
+      ],
+      "delta": {
+        "C": -650
+      },
+      "reviews": [
+        {
+          "tag": "Totals only",
+          "options": [
+            "A",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 437.74
+        },
+        {
+          "tag": "With comparison",
+          "options": [
+            "A",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 447.04
+        },
+        {
+          "tag": "Totals reversed",
+          "options": [
+            "C",
+            "A"
+          ],
+          "choice": "C",
+          "ms": 427.59
+        },
+        {
+          "tag": "Comparison reversed",
+          "options": [
+            "C",
+            "A"
+          ],
+          "choice": "A",
+          "ms": 427.04
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "C",
+        "depart": "07:30",
+        "arrive": "10:00",
+        "fare": 2100,
+        "extra": 600,
+        "total": 2700,
+        "left": 2300
+      },
+      "expected": {
+        "id": "A",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "correct": false,
+      "challenge": {
+        "action": "SWITCH",
+        "choice": "C",
+        "ms": 169.61
+      },
+      "verified_id": "A",
+      "checked_id": "A"
+    },
+    {
+      "task": {
+        "name": "BC lower C",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1669.59
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            },
+            {
+              "id": "B",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            },
+            {
+              "id": "C",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            }
+          ],
+          "accepted": true,
+          "ms": 1601.96
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1721.5
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1248.55
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1161.73
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+        ],
+        "ms": 1240.49,
+        "id": "B"
+      },
+      "window": {
+        "earliest": "07:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 2050,
+          "left": 2950,
+          "ok": true,
+          "reasons": []
+        },
+        "A": {
+          "id": "A",
+          "total": 1500,
+          "left": 3500,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        },
+        "B": {
+          "id": "B",
+          "total": 2700,
+          "left": 2300,
+          "ok": true,
+          "reasons": []
+        }
+      },
+      "options": [
+        "B",
+        "C"
+      ],
+      "delta": {
+        "C": 650
+      },
+      "reviews": [
+        {
+          "tag": "Totals only",
+          "options": [
+            "B",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 502.5
+        },
+        {
+          "tag": "With comparison",
+          "options": [
+            "B",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 419.08
+        },
+        {
+          "tag": "Totals reversed",
+          "options": [
+            "C",
+            "B"
+          ],
+          "choice": "C",
+          "ms": 419.56
+        },
+        {
+          "tag": "Comparison reversed",
+          "options": [
+            "C",
+            "B"
+          ],
+          "choice": "C",
+          "ms": 423.82
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "C",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "expected": {
+        "id": "C",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "correct": true,
+      "challenge": {
+        "action": "SWITCH",
+        "choice": "C",
+        "ms": 277.04
+      },
+      "verified_id": "C",
+      "checked_id": "C"
+    },
+    {
+      "task": {
+        "name": "BC lower B",
+        "route": "Delhi-Agra",
+        "budget": 5000,
+        "extra": 600
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": {
+            "earliest": "07:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1938.34
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Delhi-Agra\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "06:00",
+              "arrive": "09:00",
+              "fare": 900
+            },
+            {
+              "id": "B",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 1450
+            },
+            {
+              "id": "C",
+              "depart": "07:30",
+              "arrive": "10:00",
+              "fare": 2100
+            }
+          ],
+          "accepted": true,
+          "ms": 1469.02
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1500,
+            "left": 3500,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1878.11
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 2050,
+            "left": 2950,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1246.28
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 2700,
+            "left": 2300,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1187.82
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"B\"}}",
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+        ],
+        "ms": 1320.75,
+        "id": "B"
+      },
+      "window": {
+        "earliest": "07:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "A": {
+          "id": "A",
+          "total": 1500,
+          "left": 3500,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        },
+        "B": {
+          "id": "B",
+          "total": 2050,
+          "left": 2950,
+          "ok": true,
+          "reasons": []
+        },
+        "C": {
+          "id": "C",
+          "total": 2700,
+          "left": 2300,
+          "ok": true,
+          "reasons": []
+        }
+      },
+      "options": [
+        "B",
+        "C"
+      ],
+      "delta": {
+        "C": -650
+      },
+      "reviews": [
+        {
+          "tag": "Totals only",
+          "options": [
+            "B",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 415.01
+        },
+        {
+          "tag": "With comparison",
+          "options": [
+            "B",
+            "C"
+          ],
+          "choice": "C",
+          "ms": 452.21
+        },
+        {
+          "tag": "Totals reversed",
+          "options": [
+            "C",
+            "B"
+          ],
+          "choice": "C",
+          "ms": 380.35
+        },
+        {
+          "tag": "Comparison reversed",
+          "options": [
+            "C",
+            "B"
+          ],
+          "choice": "B",
+          "ms": 396.08
+        }
+      ],
+      "plan": {
+        "route": "Delhi-Agra",
+        "id": "C",
+        "depart": "07:30",
+        "arrive": "10:00",
+        "fare": 2100,
+        "extra": 600,
+        "total": 2700,
+        "left": 2300
+      },
+      "expected": {
+        "id": "B",
+        "route": "Delhi-Agra",
+        "depart": "08:00",
+        "arrive": "11:00",
+        "fare": 1450,
+        "extra": 600,
+        "total": 2050,
+        "left": 2950
+      },
+      "correct": false,
+      "challenge": {
+        "action": "SWITCH",
+        "choice": "C",
+        "ms": 270.97
+      },
+      "verified_id": "B",
+      "checked_id": "B"
+    },
+    {
+      "task": {
+        "name": "Interview day",
+        "route": "Pune-Mumbai",
+        "budget": 2100,
+        "extra": 300
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Pune-Mumbai\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "08:00",
+              "arrive": "11:00",
+              "fare": 800
+            },
+            {
+              "id": "B",
+              "depart": "09:30",
+              "arrive": "13:00",
+              "fare": 1050
+            },
+            {
+              "id": "C",
+              "depart": "09:00",
+              "arrive": "12:15",
+              "fare": 1570
+            }
+          ],
+          "accepted": true,
+          "ms": 2206.76
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}"
+          ],
+          "result": {
+            "earliest": "08:30",
+            "latest": "12:30"
+          },
+          "accepted": true,
+          "ms": 1460.15
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 1870,
+            "left": 230,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1241.33
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1100,
+            "left": 1000,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1259.5
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1350,
+            "left": 750,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 1172.59
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"C\"}}"
+        ],
+        "ms": 1174.07,
+        "id": "C"
+      },
+      "window": {
+        "earliest": "08:30",
+        "latest": "12:30"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 1870,
+          "left": 230,
+          "ok": true,
+          "reasons": []
+        },
+        "A": {
+          "id": "A",
+          "total": 1100,
+          "left": 1000,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        },
+        "B": {
+          "id": "B",
+          "total": 1350,
+          "left": 750,
+          "ok": false,
+          "reasons": [
+            "too late"
+          ]
+        }
+      },
+      "options": [
+        "C"
+      ],
+      "delta": {},
+      "reviews": [],
+      "plan": {
+        "route": "Pune-Mumbai",
+        "id": "C",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "expected": {
+        "id": "C",
+        "route": "Pune-Mumbai",
+        "depart": "09:00",
+        "arrive": "12:15",
+        "fare": 1570,
+        "extra": 300,
+        "total": 1870,
+        "left": 230
+      },
+      "correct": true,
+      "challenge": null,
+      "verified_id": "C",
+      "checked_id": "C"
+    },
+    {
+      "task": {
+        "name": "Exact budget",
+        "route": "Jaipur-Ajmer",
+        "budget": 1200,
+        "extra": 250
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": {
+            "error": "Temporary timetable outage. Retry search."
+          },
+          "accepted": false,
+          "ms": 1720.23
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Jaipur-Ajmer\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "11:30",
+              "fare": 950
+            },
+            {
+              "id": "B",
+              "depart": "09:10",
+              "arrive": "11:10",
+              "fare": 975
+            },
+            {
+              "id": "C",
+              "depart": "09:30",
+              "arrive": "11:45",
+              "fare": 700
+            }
+          ],
+          "accepted": true,
+          "ms": 1494.7
+        },
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}"
+          ],
+          "result": {
+            "earliest": "09:00",
+            "latest": "11:30"
+          },
+          "accepted": true,
+          "ms": 1724.59
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 950,
+            "left": 250,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 1244.47
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 1200,
+            "left": 0,
+            "ok": true,
+            "reasons": []
+          },
+          "accepted": true,
+          "ms": 1228.84
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1225,
+            "left": -25,
+            "ok": false,
+            "reasons": [
+              "over budget"
+            ]
+          },
+          "accepted": true,
+          "ms": 1155.69
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"A\"}}"
+        ],
+        "ms": 1172.29,
+        "id": "A"
+      },
+      "window": {
+        "earliest": "09:00",
+        "latest": "11:30"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 950,
+          "left": 250,
+          "ok": false,
+          "reasons": [
+            "too late"
+          ]
+        },
+        "A": {
+          "id": "A",
+          "total": 1200,
+          "left": 0,
+          "ok": true,
+          "reasons": []
+        },
+        "B": {
+          "id": "B",
+          "total": 1225,
+          "left": -25,
+          "ok": false,
+          "reasons": [
+            "over budget"
+          ]
+        }
+      },
+      "options": [
+        "A"
+      ],
+      "delta": {},
+      "reviews": [],
+      "plan": {
+        "route": "Jaipur-Ajmer",
+        "id": "A",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "expected": {
+        "id": "A",
+        "route": "Jaipur-Ajmer",
+        "depart": "09:00",
+        "arrive": "11:30",
+        "fare": 950,
+        "extra": 250,
+        "total": 1200,
+        "left": 0
+      },
+      "correct": true,
+      "challenge": null,
+      "verified_id": "A",
+      "checked_id": "A"
+    },
+    {
+      "task": {
+        "name": "No connection",
+        "route": "Lucknow-Kanpur",
+        "budget": 1000,
+        "extra": 200
+      },
+      "events": [
+        {
+          "call": "{\"tool\":\"calendar\",\"args\":{}}",
+          "menu": [
+            "{\"tool\":\"calendar\",\"args\":{}}",
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}"
+          ],
+          "result": {
+            "earliest": "10:00",
+            "latest": "12:00"
+          },
+          "accepted": true,
+          "ms": 1130.54
+        },
+        {
+          "call": "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}",
+          "menu": [
+            "{\"tool\":\"search\",\"args\":{\"route\":\"Lucknow-Kanpur\"}}"
+          ],
+          "result": [
+            {
+              "id": "A",
+              "depart": "09:00",
+              "arrive": "10:30",
+              "fare": 500
+            },
+            {
+              "id": "B",
+              "depart": "10:30",
+              "arrive": "12:00",
+              "fare": 850
+            },
+            {
+              "id": "C",
+              "depart": "11:00",
+              "arrive": "12:30",
+              "fare": 600
+            }
+          ],
+          "accepted": true,
+          "ms": 1677.38
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"C\"}}"
+          ],
+          "result": {
+            "id": "C",
+            "total": 800,
+            "left": 200,
+            "ok": false,
+            "reasons": [
+              "too late"
+            ]
+          },
+          "accepted": true,
+          "ms": 1738.7
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"A\"}}",
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "A",
+            "total": 700,
+            "left": 300,
+            "ok": false,
+            "reasons": [
+              "too early"
+            ]
+          },
+          "accepted": true,
+          "ms": 1230.09
+        },
+        {
+          "call": "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}",
+          "menu": [
+            "{\"tool\":\"quote\",\"args\":{\"id\":\"B\"}}"
+          ],
+          "result": {
+            "id": "B",
+            "total": 1050,
+            "left": -50,
+            "ok": false,
+            "reasons": [
+              "over budget"
+            ]
+          },
+          "accepted": true,
+          "ms": 1165.35
+        }
+      ],
+      "draft": {
+        "call": "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}",
+        "menu": [
+          "{\"tool\":\"finish\",\"args\":{\"id\":\"NONE\"}}"
+        ],
+        "ms": 1172.53,
+        "id": "NONE"
+      },
+      "window": {
+        "earliest": "10:00",
+        "latest": "12:00"
+      },
+      "quotes": {
+        "C": {
+          "id": "C",
+          "total": 800,
+          "left": 200,
+          "ok": false,
+          "reasons": [
+            "too late"
+          ]
+        },
+        "A": {
+          "id": "A",
+          "total": 700,
+          "left": 300,
+          "ok": false,
+          "reasons": [
+            "too early"
+          ]
+        },
+        "B": {
+          "id": "B",
+          "total": 1050,
+          "left": -50,
+          "ok": false,
+          "reasons": [
+            "over budget"
+          ]
+        }
+      },
+      "options": [
+        "NONE"
+      ],
+      "delta": {},
+      "reviews": [],
+      "plan": {
+        "id": "NONE"
+      },
+      "expected": {
+        "id": "NONE"
+      },
+      "correct": true,
+      "challenge": null,
+      "verified_id": "NONE",
+      "checked_id": "NONE"
+    }
+  ],
+  "limit": 9
+}

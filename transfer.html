@@ -1,0 +1,53 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>AgentArena · Transfer lab</title>
+<style>
+*{box-sizing:border-box}body{background:#101520;color:#f2f5ff;max-width:990px;margin:auto;padding:28px 16px;font:16px/1.5 system-ui}h1{font-size:clamp(28px,5vw,48px);margin:6px 0;letter-spacing:-.045em}small,b{color:#62e4c8}p{color:#b7c5db}nav,main,section{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}article,aside{flex:1 1 300px;background:#1a2333;padding:18px;border-radius:14px}aside{flex-basis:120px}select,button{background:#243349;color:white;padding:9px;border-radius:8px;border:1px solid #43546c;font:inherit;cursor:pointer}label{display:grid;gap:4px;font-size:14px}svg{display:block;margin:12px auto;width:100%}input{accent-color:#62e4c8;width:100%}strong{font-size:23px;display:block}em{color:#ffbf72;font-style:normal}progress{width:100%;accent-color:#62e4c8}
+</style>
+<small>AGENTARENA &nbsp; / &nbsp; 07 &nbsp; · &nbsp; TRANSFER LAB</small>
+<h1>Can the courier find a new route?</h1>
+<p>400 training layouts · 18 moves · Frozen network during evaluation</p>
+<nav><label>Test set<select id="set"><option>Generated</option><option>Day 2</option></select></label>
+<label>Layout<select id="map"></select></label><label>Training seed<select id="seed"><option>7</option><option>17</option><option>27</option></select></label>
+<label>Episodes<select id="ep"><option>2400</option><option>800</option><option>200</option><option>0</option></select></label>
+<label>Compare against<select id="other"></select></label></nav>
+<section id="curve"></section>
+<p id="note"></p>
+<main><article id="left"></article><article id="right"></article></main>
+<button id="play">Replay moves</button> <button id="fail">Next DQN failure</button> <span id="tick"></span>
+<input id="step" aria-label="Replay move" type=range min=0 max=18 value=18>
+<p>Circle = courier · Green tile = goal · Dark blocks = walls. Delivery counts and mean SPL cover the selected set. SPL gives zero for failure and shortest length divided by moves for success.</p>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), val=id=>$(id).value;
+let timer;
+const group=()=>data[val('set')], key=()=> 'S'+val('seed')+' / '+val('ep');
+function load(){
+ $('map').replaceChildren(...group().rows.map((r,i)=>new Option(r.name,i)));
+ $('other').replaceChildren(...Object.keys(group().scores).filter(k=>!k.startsWith('S')).map(k=>new Option(k,k)));
+ $('other').value=val('set')==='Generated'?'Visit rule':'Qwen3 Baseline';
+ $('note').textContent=val('set')==='Generated'?'100 held-out layouts. Qwen3 has no recorded runs here.':'Six familiar benchmark layouts excluded from DQN training. Qwen3 results replay Day 2 actions.';
+ reset()
+}
+function draw(){
+ const g=group(), row=g.rows[+val('map')], step=+val('step');
+ $('curve').innerHTML=[0,200,800,2400].map(n=>{
+ const [wins,spl]=g.scores['S'+val('seed')+' / '+n];
+ return '<aside>'+n+' episodes<strong>'+wins+' / '+g.rows.length+'</strong><progress value="'+wins+'" max="'+g.rows.length+'"></progress><br>SPL '+spl+'</aside>'
+ }).join('');
+ function grid(id,k,color){
+ const r=row.runs[k],path=r.path.slice(0,step+1),[x,y]=path.at(-1);
+ let svg='<svg viewBox="0 0 350 250">';
+ row.board.forEach((line,j)=>[...line].forEach((c,i)=>svg+='<rect x="'+(i*50+2)+'" y="'+(j*50+2)+'" width="46" height="46" rx="7" fill="'+(c==='#'?'#080c14':c==='G'?'#208368':'#344861')+'"/>'));
+ svg+='<polyline fill="none" stroke="'+color+'" stroke-width="5" points="'+path.map(([a,b])=>[a*50+25,b*50+25].join(',')).join(' ')+'"/><circle cx="'+(x*50+25)+'" cy="'+(y*50+25)+'" r="12" fill="'+color+'"/></svg>';
+ const [wins,spl]=g.scores[k];
+ $(id).innerHTML='<b style="color:'+color+'">'+k+'</b> · '+wins+'/'+g.rows.length+' · SPL '+spl+svg+(path.length<r.path.length?'Moving':r.spl?'Delivered':'Limit reached')+' · '+(path.length-1)+' moves'
+ }
+ grid('left',key(),'#62e4c8');grid('right',val('other'),'#ffbf72');$('tick').textContent=step+' / 18'
+}
+function reset(){clearInterval(timer);$('step').value=18;draw()}
+$('set').onchange=load;
+for(const id of ['map','ep','seed','other'])$(id).onchange=reset;
+$('step').oninput=()=>{clearInterval(timer);draw()};
+$('play').onclick=()=>{clearInterval(timer);$('step').value=0;draw();timer=setInterval(()=>{$('step').value++;draw();if(+val('step')>=18)clearInterval(timer)},320)};
+$('fail').onclick=()=>{const rows=group().rows;for(let i=1;i<=rows.length;i++){let j=(+val('map')+i)%rows.length;if(!rows[j].runs[key()].spl){$('map').value=j;reset();return}}$('tick').textContent='No failures for this selection'};
+load()
+</script></html>

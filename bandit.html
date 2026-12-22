@@ -1,0 +1,41 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>AgentArena · Feedback lab</title>
+<style>
+*{box-sizing:border-box}body{background:#0e1520;color:#eff6ff;font:16px/1.5 system-ui;max-width:960px;margin:auto;padding:30px 16px}h1{letter-spacing:-.045em;font-size:clamp(30px,5vw,46px);margin:8px 0}b,small{color:#63e7cb}p{color:#b8cade}select,button{font:inherit;background:#22334a;color:white;border:1px solid #445e79;border-radius:9px;padding:8px}nav,main{display:flex;gap:10px;flex-wrap:wrap;align-items:center}article,section{padding:16px;border-radius:14px;background:#192535;margin:12px 0}article{flex:1 1 290px;align-self:stretch}strong{color:#ffc470}input,progress{width:100%;accent-color:#63e7cb}table{width:100%;text-align:right;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #36465a;padding:7px}td:first-child,th:first-child{text-align:left}svg{width:100%}section{overflow:auto}
+</style>
+<small>AGENTARENA &nbsp; / &nbsp; 09 &nbsp; + &nbsp; FEEDBACK LAB</small>
+<h1>Learn from one answer at a time</h1>
+<p>Seed 0 · 120 requests · Five known domains. The router sees only the chosen expert’s feedback.</p>
+<nav><label>Policy <select id="mode"></select></label><button id="play">Play</button><button id="back">Previous</button><button id="next">Next</button><b id="tick"></b></nav>
+<input type=range min=1 max=120 value=34 id="step" aria-label="Request">
+<main><article id="case"></article><article id="belief"></article></main>
+<section><b id="stats"></b><svg id="chart" viewBox="0 0 720 118"></svg>
+<small>Gold line · Cumulative misses where another expert was correct. Fixed scale 0–70. The evaluator alone sees both answers.</small></section>
+<section><b>100 shuffled replays · means per 120 requests</b>
+<table><thead><tr><th>Policy</th><th>Correct</th><th>Qwen3 calls</th><th>Expert seconds</th></tr></thead><tbody id="scores"></tbody></table>
+<p>Recorded calls, excluding startup and routing. Replays reuse the same questions. Program means BFS, train filtering, arithmetic or keyword matching according to domain.</p></section>
+<script>
+const d=__DATA__,$=id=>document.getElementById(id),names=['Program','Qwen3'];
+for(const [k,v] of Object.entries(d.scores)){
+ $('mode').add(new Option(k,k));
+ $('scores').innerHTML+='<tr><td>'+k+'</td><td>'+v[0]+'</td><td>'+v[1]+'</td><td>'+(v[2]/1000).toFixed(2)+'</td></tr>'
+}
+function draw(){
+ const n=+$('step').value, events=d.examples[$('mode').value].slice(0,n), e=events.at(-1),r=d.rows[e.i];
+ $('tick').textContent=n+' / 120';
+ $('case').innerHTML='<b>'+r.domain+'</b><h3>'+r.text+'</h3>'+(r.board?'<pre>'+r.board.join('\n')+'</pre>':'')+names[e.arm]+' chose '+e.pick+' · <strong>Reward '+e.reward+'</strong><p>Accepted answer: '+[r.target].flat().join(' or ')+'</p>';
+ $('belief').innerHTML='<b>'+($('mode').value==='Global TS'?'Shared history':r.domain+' history')+'</b>'+e.after.map(([a,b],i)=>{
+ let x=a-Number(e.arm===i&&e.reward===1),y=b-Number(e.arm===i&&e.reward===0);
+ return '<p>'+names[i]+(e.draws.length?' · draw '+e.draws[i].toFixed(3):'')+(i===e.arm?' · selected':'')+'</p>Beta('+x+', '+y+') → Beta('+a+', '+b+')<progress max="1" value="'+a/(a+b)+'"></progress>Mean after feedback '+(100*a/(a+b)).toFixed(1)+'%'
+ }).join('');
+ let loss=0,hits=0,calls=0,pts='0,115';
+ events.forEach((v,j)=>{let row=d.rows[v.i];let ok=row.runs.some(([answer])=>[row.target].flat().includes(answer));loss+=Number(ok)-v.reward;hits+=v.reward;calls+=v.arm;pts+=' '+(6*(j+1))+','+(115-loss*1.6)});
+ $('stats').textContent=hits+' correct · '+calls+' Qwen3 calls · '+loss+' avoidable misses';
+ $('chart').innerHTML='<path d="M0 115H720" stroke="#53677d"/><polyline fill="none" stroke="#ffc470" stroke-width="3" points="'+pts+'"/>'
+}
+let timer;function stop(){clearInterval(timer);$('play').textContent='Play'}
+function move(by){$('step').value=+$('step').value+by;draw();if(+$('step').value===120)stop()}
+$('play').onclick=()=>{if($('play').textContent==='Pause')return stop();if(+$('step').value===120)$('step').value=1;draw();$('play').textContent='Pause';timer=setInterval(()=>move(1),400)};
+$('next').onclick=()=>{stop();move(1)};$('back').onclick=()=>{stop();move(-1)};
+$('step').oninput=$('mode').onchange=()=>{stop();draw()};draw()
+</script></html>

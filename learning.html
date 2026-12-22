@@ -1,0 +1,43 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>AgentArena · Learning lab</title>
+<style>
+*{box-sizing:border-box}body{margin:4vh auto;padding:0 18px;max-width:970px;background:#10151e;color:#f3f5fb;font:16px/1.5 system-ui}small,label,b{color:#67ead3}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;margin:8px 0}p{color:#bac7d9;margin:8px 0 16px}section,article{padding:18px;background:#192230;border:1px solid #334154;border-radius:16px;margin:12px 0}select,button{color:white;background:#233449;border:1px solid #435773;border-radius:8px;padding:9px;font:inherit}button{cursor:pointer}nav,main,#bars{display:flex;gap:12px;flex-wrap:wrap}article{flex:1 1 320px;margin:0}input{width:100%;accent-color:#67ead3}svg{display:block;width:100%;margin:12px auto}#bars{align-items:end;height:106px;flex-wrap:nowrap;gap:4px}#bars button{flex:1;padding:0;font-size:12px;background:transparent;border:none;color:#bbcadf}i{display:block;background:#43837f;margin:4px auto;border-radius:4px;width:80%}button[aria-pressed=true] i{background:#67ead3}output{display:block;font-family:monospace;color:#b9cce3}strong{color:#ffc073}
+</style>
+<small>AGENTARENA &nbsp; / &nbsp; 06 &nbsp; + &nbsp; REINFORCEMENT LEARNING</small>
+<h1>How much practice does it take?</h1>
+<p>Six maps · 18 moves per delivery · Separate Q-table for each map and seed</p>
+<nav><label>Map <select id="map"></select></label><label>Seed <select id="seed"></select></label><label>Qwen3 <select id="mode"></select></label></nav>
+<section><b id="score"></b><div id="bars"></div><input type=range min=0 max=8 value=8 id="ep" aria-label="Practice checkpoint">
+<small>Practice episodes per table · Bars show delivery rate across all 120 evaluations. Select a bar or drag the slider.</small></section>
+<main><article><strong id="left"></strong><div id="a"></div></article><article><b id="right"></b><div id="b"></div></article></main>
+<section><button id="play">Replay moves</button> <span id="move"></span><input type=range min=0 max=18 value=18 id="step" aria-label="Move">
+<output id="values"></output></section>
+<p>Circle = courier · Square = destination. SPL rewards short successful routes. Day 2 records one run per map per Qwen3 mode. Q-learning gets repeated practice on these exact maps. This comparison measures familiar routes only.</p>
+<script>
+const data=__RUNS__, $=id=>document.getElementById(id), idx=id=>$(id).selectedIndex;
+function options(id,items){items.forEach(x=>$(id).add(new Option(x)))}
+options('map',data.maps.map(m=>m.name));$('map').selectedIndex=2;
+options('seed',data.maps[0].trials.map((_,i)=>i));options('mode',Object.keys(data.maps[0].opponents));
+let timer;
+function draw(){
+ const m=data.maps[idx('map')],j=+$('ep').value,q=m.trials[idx('seed')][j],k=$('mode').value,r=m.opponents[k],s=data.scores['Q @ '+q.episode],o=data.scores[k];
+ $('score').textContent='After '+q.episode+' episodes · Q-learning '+s.delivered+'/120 · SPL '+s.spl+'   |   '+k+' '+o.delivered+'/6 · SPL '+o.spl;
+ $('bars').innerHTML=data.checkpoints.map((n,h)=>{let v=data.scores['Q @ '+n].delivered;return '<button aria-pressed="'+(h===j)+'" onclick="pick('+h+')">'+Math.round(v/1.2)+'%<i style="height:'+Math.max(2,v/2)+'px"></i>'+n+'</button>'}).join('');
+ $('left').textContent='Qwen3 · '+k+' / Day 2';$('right').textContent='Q-learning · '+q.episode+' practice episodes';
+ function grid(id,t,color){
+ let path=t.path.slice(0,+$('step').value+1),[x,y]=path.at(-1),svg='<svg viewBox="0 0 350 250">';
+ m.board.forEach((row,b)=>[...row].forEach((c,a)=>svg+='<rect x="'+(a*50+2)+'" y="'+(b*50+2)+'" width="46" height="46" rx="6" fill="'+(c==='#'?'#53647a':c==='G'?'#318a70':'#10151e')+'"/>'));
+ svg+='<polyline fill="none" stroke="'+color+'" stroke-width="5" stroke-linejoin="round" points="'+path.map(([a,b])=>[a*50+25,b*50+25].join(',')).join(' ')+'"/>';
+ $(id).innerHTML=svg+'<circle cx="'+(x*50+25)+'" cy="'+(y*50+25)+'" r="12" fill="'+color+'"/></svg>'+(path.length<t.path.length?'Moving':t.spl?'Delivered':'Limit reached')+' · '+(path.length-1)+' moves';
+ }
+ grid('a',r,'#ffc073');grid('b',q,'#67ead3');
+ $('values').textContent='Start Q-values   '+Object.entries(q.start_values).map(([a,v])=>a+' '+v).join('   ')+' | Practice deliveries '+q.wins+'/'+q.episode;
+ $('move').textContent='Tick '+$('step').value+' / 18'
+}
+function pick(j){$('ep').value=j;reset()}
+function reset(){clearInterval(timer);$('step').value=18;draw()}
+for(let id of ['map','mode','seed','ep'])$(id).oninput=reset;
+$('step').oninput=()=>{clearInterval(timer);draw()};
+$('play').onclick=()=>{clearInterval(timer);$('step').value=0;draw();timer=setInterval(()=>{$('step').value++;draw();if(+$('step').value>=18)clearInterval(timer)},350)};
+draw()
+</script></html>

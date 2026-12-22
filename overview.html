@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentArena · Experiment explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f9;color:#182039;font:16px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dcdfea}header div,main{width:min(1200px,94%);margin:auto}header div,footer,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header div{height:72px}header b{font-size:23px;letter-spacing:-1px;margin-right:auto}header svg{vertical-align:middle;margin-right:10px}a{color:#433aa6;text-decoration:none}a:hover{text-decoration:underline}main{display:grid;grid-template-columns:244px 1fr;gap:36px;padding:32px 0}button,select,.cta{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:11px 16px;background:#e5e6f2;color:#262958}button:hover{background:#dbdaf9}button:focus-visible,a:focus-visible{outline:3px solid #ed991a}nav button{text-align:left;width:100%;background:none;color:#354058;font-size:15px;padding:13px 10px;margin:2px 0}nav button[aria-pressed=true],.cta{background:#5146c9;color:white}button span{font:13px monospace;margin-right:12px;opacity:.8}small{font:bold 12px/1.5 monospace;letter-spacing:1.2px;color:#5d617c}nav small{display:block;margin:12px 10px}h1{font-size:clamp(30px,3.2vw,46px);line-height:1.1;letter-spacing:-1.6px;max-width:720px;margin:12px 0}p{color:#535f76;max-width:750px;margin:14px 0 20px}.row{justify-content:space-between}section{min-width:0}article{background:#18203b;border-radius:20px;padding:24px 30px;color:white;margin:20px 0;box-shadow:0 8px 20px #14205613}article small{color:#bbc6e4}article select{background:#2d395d;color:white;font-size:14px;padding:8px 10px}#bars{margin-top:16px}.bar{display:grid;grid-template-columns:126px 1fr 72px;align-items:center;gap:12px;padding:10px 0;font-size:15px}.track{border-radius:5px;background:#323b58;overflow:hidden}.track i{display:block;background:#a79dfd;height:14px;border-radius:5px}.bar b{text-align:right;font: bold 15px monospace}.best i{background:#55dfc0}.best b{color:#55dfc0}footer{font-size:15px;gap:22px}.cta{font-weight:600}#viewer{width:100%;height:80vh;border:0;border-radius:12px;background:white;margin-top:14px}#mobile{display:none}#status{color:#167156;font:13px monospace}#close{padding:6px 12px}hr{border:none;border-top:1px solid #dce0e9;margin:24px 0}
+@media(max-width:780px){nav{display:none}main{grid-template-columns:1fr;gap:14px;padding:16px 0}#mobile{display:block;width:100%}article{padding:16px}.bar{grid-template-columns:92px 1fr 58px;font-size:13px;gap:6px}.bar b{font-size:13px}header div{height:60px}header b{font-size:19px}#status{display:none}footer{gap:12px}h1{letter-spacing:-1px}}
+</style>
+<header><div><b><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#5146c9"/><path d="M7 26L18 8L29 26M12 20H24" stroke="white" stroke-width="3" fill="none"/><circle cx="18" cy="9" r="4" fill="#55dfc0"/></svg>AgentArena</b><span id="status">● Offline records</span><a href="REPORT.md">Study report ↗</a></div></header>
+<main><nav id="list" aria-label="Experiments"></nav><select id="mobile" aria-label="Experiment"></select>
+<section><small id="number"></small><h1 id="title"></h1><p id="note"></p>
+<article><div class="row"><small id="unit"></small><select id="sort" aria-label="Chart order"><option>Study order</option><option>Highest first</option></select></div><div id="bars"></div></article>
+<footer><button class="cta" id="open">Explore replay ↓</button><a id="full" target="_blank" rel="noopener">Full screen ↗</a><a id="raw">Source data</a><a id="lesson">Lesson</a></footer>
+<div hidden id="panel"><hr><div class="row"><b id="label"></b><button id="close">Close replay ×</button></div><iframe id="viewer" title="Interactive study replay"></iframe></div>
+</section></main>
+<script>
+const studies=__STUDIES__, $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+let current;
+studies.forEach((s,i)=>{
+ if([0,2,5,7].includes(i)){const h=document.createElement('small');h.textContent=({0:'NAVIGATION',2:'AGENT DESIGN',5:'REINFORCEMENT',7:'ROUTING'})[i];$('list').append(h)}
+ let b=document.createElement('button'),num=document.createElement('span');num.textContent=pad(i+1);b.append(num,s.title);b.onclick=()=>location.hash=i+1;$('list').append(b);
+ $('mobile').add(new Option(pad(i+1)+' · '+s.title,i+1))
+});
+function chart(){
+ const bars=$('bars'),items=Object.entries(current.scores),best=Math.max(...Object.values(current.scores));
+ if($('sort').selectedIndex)items.sort((a,b)=>b[1]-a[1]);bars.replaceChildren();
+ for(const [name,v] of items){
+ const row=document.createElement('div');row.className='bar'+(v===best?' best':'');
+ const track=document.createElement('div'),fill=document.createElement('i'),score=document.createElement('b');
+ track.className='track';fill.style.width=v*100+'%';track.append(fill);
+ score.textContent=+(100*v).toFixed(2)+'%';row.append(name,track,score);bars.append(row)
+ }}
+function closeReplay(){$('panel').hidden=true;$('viewer').removeAttribute('src')}
+function load(){
+ const n=/^#[1-9]$/.test(location.hash)?Number(location.hash[1]):9;
+ current=studies[n-1];closeReplay();$('mobile').value=n;
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===n-1));
+ $('number').textContent='STUDY '+pad(n)+' / 09   ·   '+current.title.toUpperCase();
+ $('title').textContent=current.question;$('note').textContent=current.note;$('unit').textContent=current.unit.toUpperCase();
+ $('full').href=current.replay;$('lesson').href='DAY'+n+'.md';$('raw').href=current.source;$('label').textContent=current.title;chart()
+}
+$('mobile').onchange=()=>location.hash=$('mobile').value;$('sort').onchange=chart;
+$('open').onclick=()=>{$('viewer').src=current.replay;$('panel').hidden=false;$('panel').scrollIntoView()};
+$('close').onclick=()=>{closeReplay();$('open').focus()};onhashchange=load;load()
+</script></html>
