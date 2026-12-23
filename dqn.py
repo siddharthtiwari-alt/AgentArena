@@ -130,7 +130,13 @@ def train(boards, seed, episodes=2400):
             yield episode+1, [p.copy() for p in net]
 
 
+def best_index(scores):
+    # BLAS implementations can differ by a few ulps for identical features.
+    # Resolve numerical ties in the arena's fixed legal move order.
+    return int(np.argmax(scores >= scores.max() - 1e-12))
+
+
 def policy(net):
     def act(obs):
-        return list(obs.options)[predict(net, features(obs)).argmax()]
+        return list(obs.options)[best_index(predict(net, features(obs)))]
     return act

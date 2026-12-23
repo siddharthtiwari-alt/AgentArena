@@ -1,7 +1,7 @@
 """Release checks that need only the local recordings and NumPy."""
 import unittest
 from day10 import ROOT, overview, read, render
-from day9 import METHODS, experiment, grade, run
+from day9 import METHODS, grade, run
 
 
 class ReleaseTests(unittest.TestCase):
@@ -22,9 +22,18 @@ class ReleaseTests(unittest.TestCase):
         d = read('day9-results.json')
         for method in METHODS:
             events = run(d['rows'],0,method)
-            self.assertEqual(events,d['examples'][method])
-            for e in events:
+            for e, saved in zip(events, d['examples'][method], strict=True):
+                # Beta sampling uses platform math. Only draws may vary slightly.
+                for a, b in zip(e['draws'], saved['draws'], strict=True):
+                    self.assertAlmostEqual(a, b, delta=1e-12)
+                self.assertEqual({**e, 'draws': saved['draws']}, saved)
                 self.assertEqual(grade(d['rows'][e['i']],e['pick']),e['reward'])
+
+    def test_policy_ties(self):
+        import numpy as np
+        from dqn import best_index
+        self.assertEqual(best_index(np.array([-3., -2., -2. + 1e-14])), 1)
+        self.assertEqual(best_index(np.array([-3., -2., -2. + 1e-8])), 2)
 
     def test_transfer(self):
         from day7 import SEEDS, trace
